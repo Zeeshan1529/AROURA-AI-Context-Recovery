@@ -119,3 +119,4 @@ AI-assisted debugging suggestions
 Goal
 
 AURORA transforms AI from a simple code assistant into a developer context recovery system, helping engineers regain focus and productivity after interruptions.
+# AROURA-AI-Context-Recovery
